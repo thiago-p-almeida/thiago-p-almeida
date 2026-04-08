@@ -2,7 +2,7 @@
 
 **Data Analyst | Pragmatic Problem Solver**
 
-I bridge the gap between raw data and business strategy. With a background in Information Systems and experience leading tech teams in startups, I don't just write scripts—I design scalable data architectures and automations that drive real business value.
+I bridge the gap between raw data and business strategy. With a background in Information Systems and experience leading tech teams in startups, I don't just write scripts, I design scalable data architectures and automations that drive real business value.
 
 ---
 
