@@ -1,4 +1,4 @@
-# Thiago Almeida
+# Thiago P. Almeida
 
 **Data Analyst | Pragmatic Problem Solver**
 
