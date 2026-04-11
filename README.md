@@ -8,9 +8,7 @@ I like to keep things practical. Instead of just writing scripts, I use AI tools
 
 Currently, I work as a freelance data analyst, helping businesses make sense of their metrics and reduce manual work. I am always open to talking about data strategy, new projects, or sharing ideas about how to make technology work better for people.
 
-follow me on:
-
-<a href="https://www.linkedin.com/in/thiago-p-almeida/">
+follow me on: <a href="https://www.linkedin.com/in/thiago-p-almeida/">
   <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2" height="40">
 </a> 
 <a href="https://www.hackerrank.com/profile/thiagoalmeida_ti">
