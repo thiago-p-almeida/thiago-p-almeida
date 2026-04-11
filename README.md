@@ -1,48 +1,13 @@
-# Thiago P. Almeida
+Hi, Im Thiago, a Brazilian Data Analyst
 
-**Data Analyst | Pragmatic Problem Solver**
+![Python](https://img.shields.io/badge/Python-151515?style=flat-square&logo=python) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-151515?style=flat-square&logo=postgresql) ![SQL](https://img.shields.io/badge/SQL-151515?style=flat-square&logo=sqlite) ![Streamlit](https://img.shields.io/badge/Streamlit-151515?style=flat-square&logo=streamlit) ![Docker](https://img.shields.io/badge/Docker-151515?style=flat-square&logo=docker) ![FastAPI](https://img.shields.io/badge/FastAPI-151515?style=flat-square&logo=fastapi)
 
-I bridge the gap between raw data and business strategy. With a background in Information Systems and experience leading tech teams in startups, I don't just write scripts, I design scalable data architectures and automations that drive real business value.
+My background is in Information Systems, and I spent the last few years working as a Tech Lead in startups. Now, my focus is entirely on data analysis, where I build automations, dashboards, and scalable architectures to solve real business problems.
 
----
+I like to keep things practical. Instead of just writing scripts, I use AI tools to speed up my coding process while relying on solid software architecture principles, like MVC and clean code, to make sure everything runs smoothly and is easy to maintain.
 
-### ❖ My Engineering Philosophy
+Currently, I work as a freelance data analyst, helping businesses make sense of their metrics and reduce manual work. I am always open to talking about data strategy, new projects, or sharing ideas about how to make technology work better for people.
 
-I believe that technology should serve the business, not the other way around. 
+follow me on:
 
-- **Business-Driven:** Code is just a tool. The ultimate goal is always to optimize processes, reduce costs, or increase revenue.
-- **AI-Leveraged, Human-Architected:** I heavily utilize AI-assisted development (Prompt Engineering) to accelerate delivery, but I rely on classic software architecture (MVC, Clean Code) to ensure sustainability and scalability.
-- **Pragmatism over Hype:** I choose the right tool for the job, whether it's a complex Python/PostgreSQL pipeline or a highly efficient Google Apps Script automation.
-
----
-
-### ⌘ Core Competencies
-
-- **Data & Analytics:** Python (Pandas, NumPy), Advanced SQL, PostgreSQL, PostGIS
-- **Architecture & Backend:** FastAPI, Django, Docker, MVC Pattern
-- **Visualization:** Streamlit, Plotly, Tableau
-- **AI & Automation:** LangChain, OpenAI API, RPA, Google Workspace APIs
-
----
-
-### ◈ Featured Work
-
-I focus on quality over quantity. Here are the projects that best represent my current focus:
-
-**[CESOL - School Management Dashboard](https://github.com/thiago-p-almeida/cesol_dashboard)**  
-A full-stack BI dashboard designed to centralize educational and financial KPIs.
-> **Impact:** Reduced financial analysis time from 3 weeks to 1 week.  
-> **Stack:** Python, Docker, SQLAlchemy 2.0, PostgreSQL, Plotly.
-
-**[RPA Client Risk Bot](https://github.com/thiago-p-almeida/rpa-client-risk-bot)**  
-An automation pipeline for client risk analysis, built with clean code practices.
-> **Impact:** Eliminated manual data entry and optimized repetitive tasks.  
-> **Stack:** Python, Automation, AI-Assisted Coding.
-
----
-
-### ✉ Let's Connect
-
-I'm always open to discussing data strategy, architecture, or new opportunities.
-
-[LinkedIn](https://linkedin.com/in/thiago-p-almeida) •[thiagoalmeida.ti@gmail.com](mailto:thiagoalmeida.ti@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-151515?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/thiago-p-almeida/) [![HackerRank](https://img.shields.io/badge/HackerRank-151515?style=flat-square&logo=hackerrank)](https://www.hackerrank.com/profile/thiagoalmeida_ti)
