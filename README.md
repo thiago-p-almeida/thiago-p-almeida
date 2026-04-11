@@ -1,8 +1,8 @@
 Hi, Im Thiago, a Brazilian Data Analyst 👋
 
-![Python](https://img.shields.io/badge/Python-151515?style=for-the-badge&logo=python) ![PyTorch](https://img.shields.io/badge/PyTorch-151515?style=for-the-badge&logo=pytorch) ![LLM](https://img.shields.io/badge/LLM-151515?style=for-the-badge&logo=openai) ![Agent](https://img.shields.io/badge/Agent-151515?style=for-the-badge&logo=langchain) ![Graph Analytics](https://img.shields.io/badge/Graph_Analytics-151515?style=for-the-badge&logo=neo4j) ![RAG](https://img.shields.io/badge/RAG-151515?style=for-the-badge&logo=weaviate) ![NPL](https://img.shields.io/badge/NPL-151515?style=for-the-badge&logo=ibmwatson) ![Web Design](https://img.shields.io/badge/Web_Design-151515?style=for-the-badge&logo=figma)
+<img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB" height="32"> <img src="https://img.shields.io/badge/PyTorch-111111?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" height="32"> <img src="https://img.shields.io/badge/LLM-111111?style=for-the-badge&logo=openai&logoColor=00A67E" height="32"> <img src="https://img.shields.io/badge/Agent-111111?style=for-the-badge&logo=langchain&logoColor=FFFFFF" height="32"> <img src="https://img.shields.io/badge/Graph_Analytics-111111?style=for-the-badge&logo=neo4j&logoColor=008CC1" height="32"> <img src="https://img.shields.io/badge/RAG-111111?style=for-the-badge&logo=weaviate&logoColor=21CBCE" height="32"> <img src="https://img.shields.io/badge/NPL-111111?style=for-the-badge&logo=huggingface&logoColor=FFD21E" height="32"> <img src="https://img.shields.io/badge/Web_Design-111111?style=for-the-badge&logo=figma&logoColor=F24E1E" height="32">
 
-My background is in Information Systems, and I spent the last few years working as a Tech Lead in startups. Now, my focus is entirely on data analysis, where I build automations, dashboards, and scalable architectures to solve real business problems.
+My primary programming language is Python, my focus is on data engineering and analysis, where I build automations and scalable architectures to solve real business problems.
 
 I like to keep things practical. Instead of just writing scripts, I use AI tools to speed up my coding process while relying on solid software architecture principles, like MVC and clean code, to make sure everything runs smoothly and is easy to maintain.
 
@@ -10,4 +10,9 @@ Currently, I work as a freelance data analyst, helping businesses make sense of 
 
 follow me on:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-151515?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/thiago-p-almeida/) [![HackerRank](https://img.shields.io/badge/HackerRank-151515?style=for-the-badge&logo=hackerrank)](https://www.hackerrank.com/profile/thiagoalmeida_ti)
+<a href="https://www.linkedin.com/in/thiago-p-almeida/">
+  <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2" height="40">
+</a> 
+<a href="https://www.hackerrank.com/profile/thiagoalmeida_ti">
+  <img src="https://img.shields.io/badge/HackerRank-111111?style=for-the-badge&logo=hackerrank&logoColor=00EA64" height="40">
+</a>
