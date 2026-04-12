@@ -6,8 +6,6 @@ My primary programming language is Python, and my long-term interests focus on D
 
 I hope to grow into a full stack engineer and an independent developer known for creating polished and thoughtful work. I also enjoy designing visually aesthetic web pages and creative digital content.
 
-I'm currently a senior at BUPT, usually based in Beijing or Shanghai. Now at Shanda Group, I focus on the practical implementation and realization of the 'AI Predicting the Future' vision.
-
 follow me on: <a href="https://www.linkedin.com/in/thiago-p-almeida/">
   <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2" height="40">
 </a> 
